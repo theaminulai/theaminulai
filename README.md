@@ -1,4 +1,4 @@
-![I'm Aminul Islam,](https://github.com/theaminulai/theaminulai/blob/main/Github-Profile-Photo.png?raw=true)
+![I'm Aminul Islam,](https://github.com/theaminulai/theaminulai/blob/main/aminul-banner.png?raw=true)
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-theaminul.com-000000?style=for-the-badge&logo=todoist&logoColor=white)](https://theaminul.com)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/theaminulai/)
